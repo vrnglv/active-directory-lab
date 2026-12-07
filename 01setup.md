@@ -1,8 +1,8 @@
 # 01 – Setup: Network and Domain Controller
 
 ## Environment
-- Host: [MYPC – i7 4770, 16GB RAM]
-- Hypervisor: Oracle VirtualBox [version]
+- Host: MYPC – i7 4770, 16GB RAM
+- Hypervisor: Oracle VirtualBox
 - VMs:
   | Name     | OS                          | IP           | RAM  |
   |----------|-----------------------------|--------------|------|
@@ -32,8 +32,8 @@
 | Issue | Cause | Fix |
 |-------|-------|-----|
 | VirtualBox rejected `10.10.10.10/24` as prefix | Entered a host address, not a network address | Used `10.10.10.0/24` |
-| IPv4 unchecked on the adapter | [unknown ] | Enabled IPv4, set static IP |
-| [Promote option not showing] | Role install hadn't finished/started | 
+| IPv4 unchecked on the adapter | unknown | Enabled IPv4, set static IP |
+| Promote option not showing | Role install hadn't finished/started | 
 
 ## What I learned
 - [Microsoft's best-practice tool prefers the DC's own IP (10.10.10.10) over 127.0.0.1,
