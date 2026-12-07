@@ -25,17 +25,16 @@
 7. Verified AD DS and DNS running, internet working
 8. Took snapshot "DC clean"
 
-![Deployment config](images/01-deployment-config.png)
-![Prerequisite check](images/02-prereq-check.png)
+![Deployment config](images/1.png)
+![Prerequisite check](images/6.png)
 
 ## Issues and fixes
 | Issue | Cause | Fix |
 |-------|-------|-----|
 | VirtualBox rejected `10.10.10.10/24` as prefix | Entered a host address, not a network address | Used `10.10.10.0/24` |
-| Guest Additions CD wouldn't load | [what you think caused it] | [what you did] |
-| IPv4 unchecked on the adapter | [unknown / your guess] | Enabled IPv4, set static IP |
-| [Promote option not showing] | [Role install hadn't finished/started] | [what you did] |
+| IPv4 unchecked on the adapter | [unknown ] | Enabled IPv4, set static IP |
+| [Promote option not showing] | Role install hadn't finished/started | 
 
 ## What I learned
-- [2–3 lines in your own words, e.g. why the DC points DNS to itself,
-  why the prefix ends in .0]
+- [Microsoft's best-practice tool prefers the DC's own IP (10.10.10.10) over 127.0.0.1,
+  why the prefix ends in .0, and the fact i have to check what im writing :) ]
