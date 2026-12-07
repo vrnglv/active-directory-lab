@@ -29,14 +29,16 @@ In production I'd use 12–14+.
 ### Account lockout
 Locked a user with 5 wrong passwords, unlocked via ADUC → Account tab.
 ![Locked out](images/lockout.png)
+![Locked out](images/jhnunlockacc.png)
+
 
 ### Password reset
 Reset password with "must change at next logon"; user was forced to set a new one.
-![Password reset](images/password-reset.png)
+![Password reset](images/jsilverhandpasschang.png)
 
 ### Leaver
 Disabled the account and moved it to the Disabled OU; login was refused.
-![Disabled account](images/disabled.png)
+![Disabled account](images/accdisabled.png)
 
 # Errors and Fixes – Users and GPOs
 
