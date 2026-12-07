@@ -24,6 +24,7 @@
 6. Promoted to domain controller – new forest `lab.local`
 7. Verified AD DS and DNS running, internet working
 8. Took snapshot "DC clean"
+   (images/scrdc1.png)
 
 ![Deployment config](images/1.png)
 ![Prerequisite check](images/6.png)
