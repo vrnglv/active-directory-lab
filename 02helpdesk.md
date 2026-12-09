@@ -22,7 +22,7 @@ In production I'd use 12–14+.
 - Share permissions: Domain Users – Change, Read
 - NTFS permissions: Domain Users – Modify
 
-![S: drive mapped](images/s-drive.png)
+![S: drive mapped](images/diskS.png)
 ![gpresult](images/gpresult.png)
 
 ## Help desk tasks
