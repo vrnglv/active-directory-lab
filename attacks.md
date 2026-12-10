@@ -13,7 +13,7 @@ To make the domain attackable, I added on DC01:
 
 Both passwords were chosen from rockyou.txt on purpose, verified with:
 ```
-grep -x '<password>' /usr/share/wordlists/rockyou.txt
+grep -x '<password>' /usr/share/wordlists/rockyou.tx
 ```
 
 ---
