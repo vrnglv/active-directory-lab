@@ -19,12 +19,14 @@ Kali	Kali Linux	10.10.10.30	Attacker (not domain-joined)
 
 Network: VirtualBox NAT Network NatNetwork, 10.10.10.0/24, DHCP off (static IPs).
 
+``
         NatNetwork 10.10.10.0/24
    ┌──────────┬──────────┬──────────┐
    │  DC01    │ CLIENT01 │   Kali   │
    │  .10     │   .20    │   .30    │
    │ DNS/AD   │  client  │ attacker │
    └──────────┴──────────┴──────────┘
+``
 Documentation
 01 – Setup: network, DC, client
 02 – Users, groups, GPOs, help desk
