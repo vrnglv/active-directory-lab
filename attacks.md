@@ -91,7 +91,8 @@ Result: password cracked → `[the cracked password]`
 
 ---
 
-## Notes
+ Notes
+
 - Hashcat ran on CPU inside the VM (VirtualBox doesn't pass the GPU through),
   so cracking was slower than on the host's RTX 3060. Fine for rockyou passwords.
 - "Watchdog: Hardware monitoring interface not found" ???
