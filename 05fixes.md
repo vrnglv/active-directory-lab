@@ -33,14 +33,14 @@ Result: failed with KDC_ERR_PREAUTH_REQUIRED – no hash returned.
 AS-REP fixed - preauth required
 ![AS-REP fixed - preauth required](images/asrephashfailed.png)
 
-Summary
+## Summary
 
-Attack	Weakness	Fix	Verified by
-Kerberoasting	SPN account with weak password	Long random password / gMSA	Crack now exhausts
+| Attack | Weakness | Fix | Verified by |
+|--------|----------|-----|-------------|
+| Kerberoasting | SPN account with weak password | Long random password / gMSA | Crack now exhausts |
+| AS-REP roasting | Preauth disabled | Re-enable preauth | Attack returns preauth-required error |
 
-AS-REP roasting	Preauth disabled	Re-enable preauth	Attack returns preauth-required error
-
-What I learned
-
-Can't block Kerberoasting outright, only make the hash uncrackable. Learned that password length beats complexity.
-What a gMSA is and why it's better than a manual password
+## What I learned
+- How you can't block Kerberoasting outright, only make the hash uncrackable
+- Why password length beats complexity/leetspeak against offline cracking
+- What a gMSA is and why it's better than a manual password
