@@ -32,7 +32,7 @@ Note: the invalid ones (e.g. `panam.palmer`) exist but under a different logon
 name – `ppalmer` is valid, so that is the real sAMAccountName. The name in the
 list must match the account's logon name exactly.
 
-![Kerbrute enumeration](images/kerbrute.png)
+![Kerbrute enumeration](images/kerbrute.png
 
 ---
 
