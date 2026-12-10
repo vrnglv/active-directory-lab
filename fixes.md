@@ -34,11 +34,13 @@ AS-REP fixed - preauth required
 ![AS-REP fixed - preauth required](images/asrephashfailed.png)
 
 Summary
+
 Attack	Weakness	Fix	Verified by
 Kerberoasting	SPN account with weak password	Long random password / gMSA	Crack now exhausts
 
 AS-REP roasting	Preauth disabled	Re-enable preauth	Attack returns preauth-required error
 
 What I learned
+
 Can't block Kerberoasting outright, only make the hash uncrackable. Learned that password length beats complexity.
 What a gMSA is and why it's better than a manual password
