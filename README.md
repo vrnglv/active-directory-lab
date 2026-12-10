@@ -21,11 +21,9 @@ Network: VirtualBox NAT Network NatNetwork, 10.10.10.0/24, DHCP off (static IPs)
 
 ``
         NatNetwork 10.10.10.0/24
-   ┌──────────┬──────────┬──────────┐
-   │  DC01    │ CLIENT01 │   Kali   │
-   │  .10     │   .20    │   .30    │
-   │ DNS/AD   │  client  │ attacker │
-   └──────────┴──────────┴──────────┘
+ [ DC01 .10 ]---[ CLIENT01 .20 ]---[ Kali .30 ]
+   DNS/AD          client          attacker
+        NatNetwork 10.10.10.0/24
 ``
 Documentation
 01 – Setup: network, DC, client
