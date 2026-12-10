@@ -1,4 +1,4 @@
-# 03 – Attacks: Kerberoasting and AS-REP Roasting
+# 03 – Attacks: Kerberoasting and AS-REP Roastin
 
 All attacks were run from the Kali VM (10.10.10.30) against DC01 (10.10.10.10),
 domain `lab.local`. Kali is not domain-joined – it plays an attacker on the
