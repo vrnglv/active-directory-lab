@@ -1,4 +1,4 @@
-# 03 – Attacks: Kerberoasting and AS-REP Roastin
+# 04 – Attacks: Kerberoasting and AS-REP Roasting
 
 All attacks were run from the Kali VM (10.10.10.30) against DC01 (10.10.10.10),
 domain `lab.local`. Kali is not domain-joined – it plays an attacker on the
@@ -13,8 +13,11 @@ To make the domain attackable, I added on DC01:
 
 Both passwords were chosen from rockyou.txt on purpose, verified with:
 ```
-grep -x '<password>' /usr/share/wordlists/rockyou.tx
+grep -x '<password>' /usr/share/wordlists/rockyou.txt
 ```
+
+![Service accounts](images/serviceaccs-screen.png)
+![SPN set on svc-sql](images/setspnlns.png)
 
 ---
 
@@ -32,7 +35,7 @@ Note: the invalid ones (e.g. `panam.palmer`) exist but under a different logon
 name – `ppalmer` is valid, so that is the real sAMAccountName. The name in the
 list must match the account's logon name exactly.
 
-![Kerbrute enumeration](images/kerbrute.png
+![Kerbrute enumeration](images/kerbruteuserenum.png)
 
 ---
 
@@ -55,12 +58,13 @@ hashcat -m 13100 kerb_hash.txt /usr/share/wordlists/rockyou.txt
 
 Result: password cracked → `[the cracked password]`
 
-![Kerberoast hash](images/kerberoast-hash.png)
-![Kerberoast cracked](images/kerberoast-cracked.png)
+![Kerberoast hash](images/kerberoasthash.png)
+![Kerberoast cracked](images/kerbhashpassready.png)
 
-Error I hit on the way: authenticating as `ppalmer` failed with LDAP
-`data 52e`... actually `data 773`, which means the password was correct but the
-account was flagged "must change password at next logon". Switched to svc-backup.
+Error I hit on the way: authenticating as `ppalmer` failed with LDAP `data 773`,
+which means the password was correct but the account was flagged "must change
+password at next logon". Switched to svc-backup. (For reference: `data 52e`
+would mean an actually wrong password.)
 
 ---
 
@@ -83,19 +87,13 @@ hashcat -m 18200 asrep_hash.txt /usr/share/wordlists/rockyou.txt
 
 Result: password cracked → `[the cracked password]`
 
-![AS-REP hash](images/asrep-hash.png)
-![AS-REP cracked](images/asrep-cracked.png)
+![AS-REP hash and crack](images/asrephashdone.png)
 
 ---
 
 ## Notes
 - Hashcat ran on **CPU** inside the VM (VirtualBox doesn't pass the GPU through),
   so cracking was slower than on the host's RTX 3060. Fine for rockyou passwords.
-- "Watchdog: Hardware monitoring interface not found" is a harmless VM warning –
-  hashcat just can't read temperature sensors.
+- "Watchdog: Hardware monitoring interface not found" ???
 
-## What I learned
-- [In your own words: how Kerberoasting works – why any domain user can pull the hash]
-- [In your own words: how AS-REP roasting works – why it needs no password]
-- [The difference between hashcat modes 13100 and 18200]
-- [What LDAP error 773 vs 52e mean]
+
