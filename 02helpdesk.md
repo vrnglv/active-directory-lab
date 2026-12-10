@@ -74,7 +74,4 @@ Problems I ran into while setting up users, groups, Group Policy and the help de
 Troubleshooting order: opened the share manually (worked) →
 checked gpresult (GPO applied) → inspected GPO settings (found empty Location).
 
-## What I learned
-- why password policy must be in Default Domain Policy, not an OU
-- share vs NTFS permissions – which one wins
-- dsa.msc vs gpmc.msc
+
