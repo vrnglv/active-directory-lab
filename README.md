@@ -50,4 +50,4 @@ VirtualBox · Windows Server · Active Directory · Group Policy · Kali Linux �
 Kerbrute · Impacket (GetUserSPNs, GetNPUsers) · hashcat
 
 ## What I learned
-- [A few lines in your own words: biggest takeaways from building and attacking AD]
+- 
