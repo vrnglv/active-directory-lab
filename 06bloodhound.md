@@ -46,7 +46,7 @@ BloodHound drew the path:
 This means: an attacker who compromises ppalmer can add themselves (or anyone)
 to Domain Admins and take over the entire domain.
 
-![Attack path](images/bh-path.png)
+![Attack path](images/domainadminsppalmer.png)
 ![GenericAll abuse detail](images/bh-abuse.png)
 
 ## Fix
@@ -56,7 +56,8 @@ On DC01, removed ppalmer's Full Control over the Domain Admins group
 Verification: re-collected and confirmed the path no longer exists / ppalmer's
 outbound object control returned to 0.
 
-![Path removed](images/bh-fixed.png)
+![Path removed](images/ppalmernofullcontrol.png)
+![Path removed](images/ppalmerremoved.png)
 
 ## What I learned
 - [In your own words: what BloodHound shows that manual checking misses]
