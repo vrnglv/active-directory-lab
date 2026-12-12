@@ -18,6 +18,7 @@ hashcat -m 13100 kerb_hash2.txt /usr/share/wordlists/rockyou.txt
 Result: Status: Exhausted – the hash was still pulled, but the password was not cracked.
 
 Kerberoast fixed - exhausted
+
 ![Kerberoast fixed - exhausted](images/hashcat2exhausted.png)
 
 ## 2. AS-REP Roasting fix (svc-backup)
@@ -31,6 +32,7 @@ impacket-GetNPUsers -dc-ip 10.10.10.10 lab.local/svc-backup -no-pass -request
 Result: failed with KDC_ERR_PREAUTH_REQUIRED – no hash returned.
 
 AS-REP fixed - preauth required
+
 ![AS-REP fixed - preauth required](images/asrephashfailed.png)
 
 ## Summary
