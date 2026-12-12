@@ -1,4 +1,4 @@
-05 – Fixes and Verification
+# 05 – Fixes and Verification
 
 For each attack in attacks.md, I fixed the weakness and re-ran the exact same attack to confirm it no longer works. "Attack still runs but the hash is useless" is the goal – you can't always stop the hash being requested, only make it uncrackable.
 
