@@ -1,5 +1,5 @@
 
-## Kali build
+# 02 – Kali Linux Setup
 1. Imported the Kali VirtualBox image
 2. Set 4 GB RAM, 2 CPU, network: NatNetwork
 3. Changed the default password
