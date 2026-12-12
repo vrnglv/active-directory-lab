@@ -2,7 +2,7 @@
 
 For each attack in attacks.md, I fixed the weakness and re-ran the exact same attack to confirm it no longer works. "Attack still runs but the hash is useless" is the goal – you can't always stop the hash being requested, only make it uncrackable.
 
-1. Kerberoasting fix (svc-sql)
+# 1. Kerberoasting fix (svc-sql)
 
 Key point: you cannot stop a Kerberoast request. Any account with an SPN can be roasted by any domain user – that is how Kerberos works. The defence is to make the password impossible to crack.
 
@@ -20,7 +20,7 @@ Result: Status: Exhausted – the hash was still pulled, but the password was no
 Kerberoast fixed - exhausted
 ![Kerberoast fixed - exhausted](images/hashcat2exhausted.png)
 
-2. AS-REP Roasting fix (svc-backup)
+# 2. AS-REP Roasting fix (svc-backup)
 
 Fix: on DC01, opened svc-backup → Account tab → unticked "Do not require Kerberos preauthentication". With preauth required, you can't request the AS-REP without proving you know the password first.
 
