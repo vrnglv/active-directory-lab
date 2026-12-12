@@ -30,7 +30,7 @@ bloodhound-python -d lab.local -u svc-backup -p '<password>' -ns 10.10.10.10 -c 
 Result: 13 users, 55 groups, 2 computers, etc. The `.zip` was uploaded into the
 BloodHound CE web UI.
 
-![Collection output](images/bh-collection.png)
+![Collection output](images/collection-output-bloodhoung.png)
 
 Note: the first collection missed the GenericAll edge (ppalmer showed 0 outbound
 object control). After confirming the permission was set on DC01 and
