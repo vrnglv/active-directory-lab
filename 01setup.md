@@ -42,7 +42,7 @@
 
 ## What I learned
 - Microsoft's best-practice tool prefers the DC's own IP (10.10.10.10) over 127.0.0.1,
-  why the prefix ends in .0, and the fact i have to check what im writing :) ]
+  why the prefix ends in .0, and the fact i have to check what im writing :) 
 
   ## CLIENT01 build
 1. Created VM (4 GB RAM, 2 CPU, 64 GB disk, Windows 11 profile with TPM/Secure Boot), unattended install disabled
