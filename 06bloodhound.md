@@ -59,7 +59,4 @@ outbound object control returned to 0.
 ![Path removed](images/ppalmernofullcontrol.png)
 ![Path removed](images/ppalmerremoved.png)
 
-## What I learned
-- [In your own words: what BloodHound shows that manual checking misses]
-- [What GenericAll over a group lets an attacker do]
-- [Why collection must be verified – the 0-outbound-control lesson]
+
