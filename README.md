@@ -52,4 +52,22 @@ VirtualBox · Windows Server · Active Directory · Group Policy · Kali Linux �
 Kerbrute · Impacket (GetUserSPNs, GetNPUsers) · hashcat
 
 ## What I learned
-- wip
+- Windows Server Basics
+- OUs: LabUsers, LabGroups, LabComputers, ServiceAccounts, Disabled, Groups: IT, HR, Sales
+- Mapping Common Drive (S:)
+- Configuring Account Lockouts
+- Disabling Accounts
+- Proper Password Configuration
+- Basics of how gpmc.msc works (only for policies)
+- Same for dsa.msc 
+- How to set up Kali Linux (on a basic level) on the same network
+- nslookup, ping and sudo apt update/install
+- Kerberoasting basics and what makes a server vulnerable to it
+- AS-REP basics and what makes a server vulnerable to it
+- grep (to an extent)
+- Service Accounts and their basic functions
+-  User enumeration with Kerbrute
+-  Damage control for Kerberoasting and AS-REP
+-  Bloodhound graphs
+  
+- 
