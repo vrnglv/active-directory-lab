@@ -52,4 +52,4 @@ VirtualBox · Windows Server · Active Directory · Group Policy · Kali Linux �
 Kerbrute · Impacket (GetUserSPNs, GetNPUsers) · hashcat
 
 ## What I learned
-- 
+- wip
