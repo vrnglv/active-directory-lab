@@ -59,7 +59,7 @@ Kerbrute · Impacket (GetUserSPNs, GetNPUsers) · hashcat
 - Disabling Accounts
 - Proper Password Configuration
 - Basics of how gpmc.msc works (only for policies)
-- Same for dsa.msc 
+- Same for dsa.msc - users, groups, computers — resets, unlocks, disabling accounts
 - How to set up Kali Linux (on a basic level) on the same network
 - nslookup, ping and sudo apt update/install
 - Kerberoasting basics and what makes a server vulnerable to it
