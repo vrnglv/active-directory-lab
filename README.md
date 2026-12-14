@@ -37,6 +37,7 @@ Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static 
 3. [03 – Kali setup](03kali-setup.md)
 4. [04 – Attacks: Kerberoasting & AS-REP roasting](04attacks.md)
 5. [05 – Fixes and verification](05fixes.md)
+6. [06 - Bloodhound](06bloodhound.md)
 
 ## Attacks demonstrated
 | Attack | Target | Result | Fix |
