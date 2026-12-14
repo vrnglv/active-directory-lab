@@ -10,7 +10,6 @@ Kerberos techniques, then fixed and re-tested each weakness. Built on Oracle Vir
 - Attacking it: user enumeration, Kerberoasting, AS-REP roasting
 - Defending it: fixing each weakness and proving the fix works
 
-Most labs only show the attack. This one shows the fix and verification too.
 
 ## Lab setup
 
