@@ -9,6 +9,8 @@
   | DC01     | Windows Server (eval)       | 10.10.10.10  | 4 GB |
   | CLIENT01 | Windows 11 Enterprise (eval)| 10.10.10.20  | 4 GB |
   | Kali     | Kali Linux                  | 10.10.10.30  | 3 GB |
+  | Ubuntu Server | Ubuntu Server    | 10.10.10.40 | 4 GB |
+  
 
 ## Network
 - VirtualBox NAT Network `NatNetwork`, prefix `10.10.10.0/24`
