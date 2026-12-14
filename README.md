@@ -20,6 +20,7 @@ Most labs only show the attack. This one shows the fix and verification too.
 | CLIENT01 | Windows 11 Enterprise (eval) | 10.10.10.20 | Domain-joined client |
 | Kali | Kali Linux | 10.10.10.30 | Attacker (not domain-joined) |
 | Ubuntu Server | Ubuntu Linux | | Detection |
+
 Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static IPs).
 
 ```
