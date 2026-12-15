@@ -42,11 +42,14 @@ Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static 
 6. [06 - Bloodhound](06bloodhound.md)
 
 ## Attacks demonstrated
-| Attack | Target | Result | Fix |
-|--------|--------|--------|-----|
-| User enumeration (Kerbrute) | domain | Found valid users | n/a |
-| Kerberoasting | svc-sql (SPN) | Cracked weak password | Long password / gMSA |
-| AS-REP roasting | svc-backup (no preauth) | Cracked weak password | Re-enable preauth |
+| Attack | ATT&CK ID | Target | Result | Fix |
+|--------|-----------|--------|--------|-----|
+| User enumeration (Kerbrute) | [T1087.002(maybe T1589.002)](https://attack.mitre.org/techniques/T1087/002/) | domain | Found valid users | n/a (monitor) |
+| Kerberoasting | [T1558.003](https://attack.mitre.org/techniques/T1558/003/) | svc-sql (SPN) | Cracked weak password | Long password / gMSA |
+| AS-REP roasting | [T1558.004](https://attack.mitre.org/techniques/T1558/004/) | svc-backup (no preauth) | Cracked weak password | Re-enable preauth |
+| GenericAll → Domain Admins | [T1098(kinda)](https://attack.mitre.org/techniques/T1098/) | Domain Admins group | Path to domain takeover | Remove excess rights |
+
+
 
 ## Tools
 VirtualBox · Windows Server · Active Directory · Group Policy · Kali Linux ·
