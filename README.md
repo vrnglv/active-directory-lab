@@ -18,7 +18,7 @@ Kerberos techniques, then fixed and re-tested each weakness. Built on Oracle Vir
 | DC01 | Windows Server (eval) | 10.10.10.10 | Domain controller, DNS (`lab.local`) |
 | CLIENT01 | Windows 11 Enterprise (eval) | 10.10.10.20 | Domain-joined client |
 | Kali | Kali Linux | 10.10.10.30 | Attacker (not domain-joined) |
-| Ubuntu Server | Ubuntu Linux | | Detection |
+| Ubuntu Server | Ubuntu Linux |10.10.10.40 | Postponed| 
 
 Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static IPs).
 
