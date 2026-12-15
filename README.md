@@ -78,8 +78,7 @@ Kerbrute · Impacket (GetUserSPNs, GetNPUsers) · hashcat
 - AS-REP basics and what makes a server vulnerable to it
 - grep (to an extent)
 - Service Accounts and their basic functions
--  User enumeration with Kerbrute
--  Damage control for Kerberoasting and AS-REP
--  Bloodhound graphs
-  
-- 
+- User enumeration with Kerbrute
+- Damage control for Kerberoasting and AS-REP
+- Bloodhound graphs
+- About shields.io and draw.io
