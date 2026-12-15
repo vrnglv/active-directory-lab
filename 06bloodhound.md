@@ -1,8 +1,7 @@
 # 06 – BloodHound: Mapping Attack Paths
 
 BloodHound maps Active Directory relationships as a graph and finds paths an
-attacker can follow to reach high-value targets like Domain Admin. It turns
-"who can do what to whom" into something visual.
+attacker can follow to reach high-value targets like Domain Admin. 
 
 ## Setup
 - BloodHound Community Edition (CE) running on the Kali VM (web UI at
