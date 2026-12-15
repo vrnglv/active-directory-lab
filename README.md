@@ -1,4 +1,12 @@
 # Active Directory Attack & Defense Lab
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D6?style=flat)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
+![Impacket](https://img.shields.io/badge/Impacket-3776AB?style=flat&logo=python&logoColor=white)
+![hashcat](https://img.shields.io/badge/hashcat-760000?style=flat)
+![BloodHound](https://img.shields.io/badge/BloodHound-1A1A1A?style=flat)
+![Status](https://img.shields.io/badge/status-in_progress-yellow)
 
 A home lab where I built a small Active Directory domain, attacked it with common
 Kerberos techniques, then fixed and re-tested each weakness. Built on Oracle VirtualBox.
