@@ -60,6 +60,7 @@ It shows up as **Event 4768** with:
 
 **What to alert on:** Event 4768 + Pre-Auth Type 0 = AS-REP roasting.
 
+![AS-REP 4768 event](images/event4768.png)
 ![AS-REP 4768 event](images/event4768asrep.png)
 
 ---
