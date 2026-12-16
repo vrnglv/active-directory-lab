@@ -16,8 +16,8 @@ Kerberos techniques, then fixed and re-tested each weakness. Built on Oracle Vir
 ## What this shows
 - Building and administering Active Directory (the help desk / sysadmin side)
 - Attacking it: user enumeration, Kerberoasting, AS-REP roasting
-- Defending it: fixing each weakness and proving the fix works
-
+- Defending: fixing each weakness and proving the fix works
+- Detecting the Attack: Sysmon, catching Kerberoasting and AS-REP roasting
 
 ## Lab setup
 
@@ -48,7 +48,7 @@ Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static 
 4. [04 – Attacks: Kerberoasting & AS-REP roasting](04attacks.md)
 5. [05 – Fixes and verification](05fixes.md)
 6. [06 - Bloodhound](06bloodhound.md)
-7. [06 - Detection](07detection.md)
+7. [07 - Detection](07detection.md)
 
 ## Attacks demonstrated
 | Attack | ATT&CK ID | Target | Result | Fix |
