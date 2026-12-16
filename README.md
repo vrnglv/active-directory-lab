@@ -39,7 +39,7 @@ Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static 
    └──────────┴──────────┴──────────┘
 ```
 
-![Lab Network Diagram](lab-network.drawio.png)
+![Lab Network Diagram](images/lab-network.drawio.png)
 
 ## Documentation
 1. [01 – Setup: network, DC, client](01-etup.md)
