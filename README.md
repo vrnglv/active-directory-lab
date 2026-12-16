@@ -48,6 +48,7 @@ Network: VirtualBox NAT Network `NatNetwork`, `10.10.10.0/24`, DHCP off (static 
 4. [04 – Attacks: Kerberoasting & AS-REP roasting](04attacks.md)
 5. [05 – Fixes and verification](05fixes.md)
 6. [06 - Bloodhound](06bloodhound.md)
+7. [06 - Detection](07detection.md)
 
 ## Attacks demonstrated
 | Attack | ATT&CK ID | Target | Result | Fix |
