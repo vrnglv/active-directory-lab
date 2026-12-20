@@ -6,7 +6,7 @@
 ![Impacket](https://img.shields.io/badge/Impacket-3776AB?style=flat&logo=python&logoColor=white)
 ![hashcat](https://img.shields.io/badge/hashcat-760000?style=flat)
 ![BloodHound](https://img.shields.io/badge/BloodHound-1A1A1A?style=flat)
-![Status](https://img.shields.io/badge/status-done-green)
+![Status](https://img.shields.io/badge/status-finished-green)
 
 A home lab where I built a small Active Directory domain, attacked it with common
 Kerberos techniques, then fixed and re-tested each weakness. Built on Oracle VirtualBox.
