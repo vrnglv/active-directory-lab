@@ -13,7 +13,7 @@ On DC01, I gave a normal user (`ppalmer`) **Full Control (GenericAll)** over the
 **Domain Admins** group. This simulates a common real-world misconfiguration
 where a low-privileged account ends up with excessive rights.
 
-![GenericAll permission set](images/bh-genericall-set.png)
+
 
 ## Collection
 Collected from Kali as `svc-backup` – the account whose password I cracked
@@ -46,7 +46,6 @@ This means: an attacker who compromises ppalmer can add themselves (or anyone)
 to Domain Admins and take over the entire domain.
 
 ![Attack path](images/domainadminsppalmer.png)
-![GenericAll abuse detail](images/bh-abuse.png)
 
 ## Fix
 On DC01, removed ppalmer's Full Control over the Domain Admins group
