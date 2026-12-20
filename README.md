@@ -11,7 +11,7 @@
 A home lab where I built a small Active Directory domain, attacked it with common
 Kerberos techniques, then fixed and re-tested each weakness. Built on Oracle VirtualBox.
 
-> Status: ✅ Phases 1–7 complete (build → help desk → attacks → fixes → bloodhound → detection/sysmon) (More Soon)
+> Status: ✅ Phases 1–7 complete (build → help desk → attacks → fixes → bloodhound → detection/sysmon) 
 
 ## What this shows
 - Building and administering Active Directory (the help desk / sysadmin side)
